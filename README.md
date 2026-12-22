@@ -1,5 +1,5 @@
 # Databricks – Analyse des ventes (Sales)
-
+__
 Dépôt d'analyse des ventes, utilisé **depuis l'UI Databricks** (Repos / Git folders). VS Code sert uniquement à éditer la documentation et la configuration : aucune connexion à Databricks n'est nécessaire en local.
 
 > **Statut** : dépôt en cours d'initialisation. Les sections sont à adapter au fur et à mesure.
